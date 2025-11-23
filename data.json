@@ -1,0 +1,50 @@
+[   
+    {
+        "nome": "Bronze",
+        "MMR": "MMR: 0-274",
+        "descrição": " Ele marca o começo da jornada competitiva após a conclusão das 10 partidas de posicionamento, onde o jogo avalia seu desempenho para definir sua colocação inicial.",
+        "imagem": "images/bronze.png"
+    },
+    {   
+        "nome": "Prata",
+        "MMR": "MMR: 260-454",
+        "descrição": "Ele representa o primeiro degrau significativo de progressão e é alcançado quando o jogador demonstra um controle básico do carro, compreensão do posicionamento e coordenação com a equipe.",
+        "imagem": "images/prata.png"
+    },
+    {
+        "nome": "Ouro",
+        "MMR": "MMR: 440-635",
+        "descrição": "Representa um jogador com bom domínio das mecânicas básicas e início nas habilidades intermediárias, como rotações defensivas, passes aéreos e posicionamento ofensivo mais consistente.",
+        "imagem": "images/ouro.png"
+    },
+    {
+        "nome": "Platina",
+        "MMR": "MMR: 620-814",
+        "descrição": "Considerado o nível mais comum entre jogadores regulares, com grande variação de habilidade.",
+        "imagem": "images/platina.png"
+    },
+    {
+        "nome": "Diamante",
+        "MMR": "MMR: 800-994",
+        "descrição": "O rank Diamante é considerado um patamar de jogadores habilidosos, onde a mecânica precisa, a posição estratégica e a coordenação com a equipe começam a ser cruciais para o sucesso.",
+        "imagem": "images/diamante.png"
+    },
+    {
+        "nome": "Campeão",
+        "MMR": "MMR: 995-1.169",
+        "descrição": "Representa jogadores com alta habilidade, muitos com mais de 500 horas de jogo.",
+        "imagem": "images/campeao.png"
+    },
+    {
+        "nome": "Grande Campeão",
+        "MMR": "MMR: 1.175-1.349",
+        "descrição": "Jogadores extremamente habilidosos, muitos com milhares de horas no jogo.",
+        "imagem": "images/grandecampeao.png"
+    },
+    {
+        "nome": "Lenda Supersônica",
+        "MMR": "MMR: 1.341+",
+        "descrição": "Reservado aos melhores jogadores do mundo, com estilo agressivo e domínio completo de mecânicas avançadas.",
+        "imagem": "images/lendasupersonica.png"
+    }
+]
